@@ -1,0 +1,6 @@
+{
+  "name": "openai-codex",
+  "platform": "OpenAI Codex",
+  "status": "documented-only",
+  "evidence": "Adapter contract documented; executable integration test not available in this host."
+}

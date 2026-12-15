@@ -12,4 +12,10 @@ assert.match(sourceAudit, /Anthropic Skills/);
 assert.match(sourceAudit, /No Anthropic skill files or assets are copied/);
 assert.match(readFileSync(join(root, 'workbench/router.py'), 'utf8'), /WORKBENCH_MODELS/);
 assert.ok(existsSync(join(root, 'tests/test_core.py')), 'core tests are missing');
+const adapters = ['claude-code.json', 'cursor.json', 'openai-codex.json', 'gemini-cli.json'];
+for (const adapter of adapters) {
+  const data = JSON.parse(readFileSync(join(root, 'adapters', adapter), 'utf8'));
+  assert.equal(data.status, 'documented-only');
+  assert.ok(data.evidence);
+}
 console.log(`validated ${required.length} required paths and ${modules.length} Python modules`);

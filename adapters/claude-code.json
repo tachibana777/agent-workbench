@@ -1,0 +1,6 @@
+{
+  "name": "claude-code",
+  "platform": "Claude Code",
+  "status": "documented-only",
+  "evidence": "Adapter contract documented; executable integration test not available in this host."
+}

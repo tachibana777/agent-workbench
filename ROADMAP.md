@@ -9,7 +9,7 @@
 | 4. Open-source integration | Deferred by license | MIT sources recorded; Anthropic materials excluded |
 | 5. Original domain skills | Planned | Capability-gap review required |
 | 6. Universal core | In progress | classifier, planner, router, verifier, checkpoint implemented |
-| 7. Platform adapters | Planned | Adapter contracts documented; runtime evidence pending |
+| 7. Platform adapters | In progress | Four evidence-labeled adapter manifests and compatibility matrix |
 | 8. QA | In progress | Node structural checks pass; Python execution blocked by host policy |
 | 9. Documentation | In progress | Project control and architecture docs added |
 | 10. Independent review | Pending | Run after integration and QA completion |
