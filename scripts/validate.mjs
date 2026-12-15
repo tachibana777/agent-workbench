@@ -18,4 +18,10 @@ for (const adapter of adapters) {
   assert.equal(data.status, 'documented-only');
   assert.ok(data.evidence);
 }
+for (const skill of [
+  'skills/engineering/repository-audit/SKILL.md',
+  'skills/cybersecurity/security-scope/SKILL.md',
+  'skills/documentation/technical-review/SKILL.md',
+  'skills/presentation/slide-review/SKILL.md'
+]) assert.ok(existsSync(join(root, skill)), `missing domain skill ${skill}`);
 console.log(`validated ${required.length} required paths and ${modules.length} Python modules`);
